@@ -103,11 +103,11 @@ Interactive business intelligence dashboard for analyzing PlayStation sales and 
 
 I'm always interested in connecting with developers, recruiters and people working on interesting technology.
 
-📧 **Email:** [your-email@example.com](mailto:your-email@example.com)
+📧 **Email:** [kumaranm1201@gmail.com](mailto:kumaranm1201@gmail.com)
 
-💼 **LinkedIn:** [Add your LinkedIn](https://www.linkedin.com/)
+💼 **LinkedIn:** [https://www.linkedin.com/in/kumaran-m-392990269/](https://www.linkedin.com/in/kumaran-m-392990269/)
 
-🌐 **Portfolio:** Coming Soon
+🌐 **Portfolio:** [https://kumaran-m-portfolio.lovable.app/](https://kumaran-m-portfolio.lovable.app/)
 
 ---
 
